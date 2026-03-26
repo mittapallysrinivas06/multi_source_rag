@@ -1,0 +1,54 @@
+# ─────────────────────────────────────────────────────────────
+# Multi-Source RAG Pipeline — Python dependencies
+# Install: pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# ── Core LangChain stack ──────────────────────────────────────
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.1.0
+
+# ── LLM Providers ────────────────────────────────────────────
+langchain-openai>=0.2.0          # OpenAI GPT-4o / embeddings
+langchain-ollama>=0.2.0          # Local LLMs via Ollama
+
+# ── Embedding Providers ───────────────────────────────────────
+langchain-huggingface>=0.1.0     # HuggingFace sentence-transformers
+sentence-transformers>=3.0.0
+
+# ── Vector Databases ──────────────────────────────────────────
+langchain-chroma>=0.1.4          # ChromaDB (local / persistent)
+chromadb>=0.5.0
+
+# ── Pinecone (optional, for cloud-scale deployments) ─────────
+# langchain-pinecone>=0.2.0
+# pinecone-client>=4.0.0
+
+# ── PDF Processing ────────────────────────────────────────────
+pymupdf>=1.24.0                  # Fast native PDF parser
+pytesseract>=0.3.10              # OCR fallback (requires Tesseract binary)
+pillow>=10.0.0
+
+# ── Web Scraping ─────────────────────────────────────────────
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# ── YouTube + Audio ──────────────────────────────────────────
+yt-dlp>=2024.1.0                 # YouTube download
+soundfile>=0.12.0                # Audio I/O (no libsndfile dependency)
+transformers>=4.40.0             # Whisper ASR
+torch>=2.2.0                     # Inference backend
+
+# ── API Server ────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9          # File upload support
+
+# ── Utilities ────────────────────────────────────────────────
+python-dotenv>=1.0.0             # .env file loading
+pydantic>=2.7.0
+
+# ── Optional: Advanced retrieval ─────────────────────────────
+# flashrank>=0.2.0               # Local cross-encoder re-ranking
+# langchain-experimental>=0.3.0  # SemanticChunker
